@@ -1,0 +1,20 @@
+{
+  "id": 384076,
+  "category": {
+    "id": 1,
+    "name": "dog"
+  },
+  "name": "Aiko",
+  "photoUrls": [],
+  "tags": [
+    {
+      "id": 1,
+      "name": "vacinado"
+    },
+    {
+      "id": 2,
+      "name": "vermifugado"
+    }
+  ],
+  "status": "available"
+}
